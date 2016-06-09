@@ -15,11 +15,8 @@ we could setup a template formatter that combine multiple keys of our json objec
 				output = output + separator + value[arrKeys[i]];
 			}			
 			return output;
-		},
-		
-		myLink: function (value, linkBase) {
-			return linkBase + value;
 		}
+		
 
 The keys to be combined are passed by the data-format-options attribute as comma separated values :
 
